@@ -1,0 +1,13 @@
+{
+  "name": "dsh-subagent",
+  "displayName": "DSH Subagent",
+  "version": "0.2.0",
+  "homepage": "https://github.com/Xav1erSue/antigravity-dsh-subagent",
+  "repository": "https://github.com/Xav1erSue/antigravity-dsh-subagent",
+  "description": "Delegate independent coding, review, and codebase research tasks to DeepSeek Harness (dsh) via a thin native Antigravity subagent wrapper.",
+  "suggestedPrompts": [
+    "Check my local DeepSeek Harness (dsh) installation and version",
+    "Delegate this independent module refactor to dsh-worker and verify with tests",
+    "Run two parallel dsh-worker subagents to investigate the frontend and backend code paths"
+  ]
+}
